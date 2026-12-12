@@ -1,0 +1,9 @@
+# Local databases and runtime files
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
